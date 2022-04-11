@@ -1,1 +1,1 @@
-Copyright PowerCloud South Africa (Pty) Ltd.
+Copyright *PowerCloud South Africa*
